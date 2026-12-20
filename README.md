@@ -5,11 +5,12 @@
 # Mochiku (餅ク)
 ### Community Fork of Komikku — Taste-Matched Library Spotlight, Reader Passport, Creative Studios & Story Recap
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](/LICENSE)
-[![Platform: Android](https://img.shields.io/badge/Platform-Android%208.0+-green.svg?logo=android)](https://developer.android.com)
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.4.20-purple.svg?logo=kotlin)](https://kotlinlang.org)
-[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4.svg?logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
-[![Latest Release](https://img.shields.io/github/v/release/sky4302/mochiku?label=Release)](https://github.com/sky4302/mochiku/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/sky4302/mochiku/total?style=flat&label=downloads&labelColor=101012&color=1c1c21)](https://github.com/sky4302/mochiku/releases)
+[![Stars](https://img.shields.io/github/stars/sky4302/mochiku?style=flat&label=stars&labelColor=101012&color=1c1c21)](https://github.com/sky4302/mochiku/stargazers)
+[![Forks](https://img.shields.io/github/forks/sky4302/mochiku?style=flat&label=forks&labelColor=101012&color=1c1c21)](https://github.com/sky4302/mochiku/forks)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-1c1c21?style=flat&logo=android&logoColor=3DDC84&labelColor=101012)](https://developer.android.com)
+[![Latest Release](https://img.shields.io/github/v/release/sky4302/mochiku?style=flat&label=release&labelColor=101012&color=1c1c21)](https://github.com/sky4302/mochiku/releases/latest)
+[![License](https://img.shields.io/badge/license-Apache--2.0-1c1c21?style=flat&labelColor=101012)](/LICENSE)
 
 **Mochiku (餅ク)** is an honest, open-source community fork of [Komikku](https://github.com/komikku-app/komikku) (built upon TachiyomiSY and Mihon).
 
