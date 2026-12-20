@@ -31,31 +31,12 @@
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center"><strong>Library Spotlight &amp; Frosted Dock</strong><br/><br/><img src="docs/screenshots/01_library_spotlight.jpg" width="250" alt="Library Spotlight and Frosted Dock" /></td>
-    <td align="center"><strong>Profile Hub &amp; 3D ID Card</strong><br/><br/><img src="docs/screenshots/02_more_profile_hub.jpg" width="250" alt="Profile Hub and 3D Reader ID Card" /></td>
-    <td align="center"><strong>Passport Barcode Scan</strong><br/><br/><img src="docs/screenshots/03_passport_verified.jpg" width="250" alt="Code128 Barcode Verification Scan" /></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Story Recap Receipt</strong><br/><br/><img src="docs/screenshots/05_recap_receipt.jpg" width="250" alt="Story Recap Vintage Thermal Receipt" /></td>
-    <td align="center"><strong>Manga 3x3 Studio</strong><br/><br/><img src="docs/screenshots/06_manga_3x3_studio.jpg" width="250" alt="Manga 3x3 Studio" /></td>
-    <td align="center"><strong>Panel Print Studio</strong><br/><br/><img src="docs/screenshots/07_panel_print_studio.jpg" width="250" alt="Panel Print Card Studio" /></td>
-  </tr>
-</table>
+<p><img src="docs/screenshots/banner_01_spotlight.png" width="100%" alt="01 Discovery - Library Spotlight, Continue Reading, and Frosted Haze Dock" /></p>
+<p><img src="docs/screenshots/banner_02_passport.png" width="100%" alt="02 Identity - Reader Passport, 3D Flip ID Card, and Verified Code128 Barcode" /></p>
+<p><img src="docs/screenshots/banner_03_recap.png" width="100%" alt="03 Rewind - Story Recap Top 5 Leaderboard, Thermal Receipt, Milestone, and Reading Tempo" /></p>
+<p><img src="docs/screenshots/banner_04_studios.png" width="100%" alt="04 Studios - Manga 3x3 Grid Studio and Panel Print Studio" /></p>
 
-<details>
-  <summary>More Story Recap Screenshots (24h Reading Tempo &amp; Top 5 Leaderboard)</summary>
-  <br/>
-  <table>
-    <tr>
-      <td align="center"><strong>24h Reading Tempo</strong><br/><br/><img src="docs/screenshots/04_recap_tempo.jpg" width="250" alt="24-Hour Reading Tempo" /></td>
-      <td align="center"><strong>Top 5 Leaderboard</strong><br/><br/><img src="docs/screenshots/08_top_leaderboard.jpg" width="250" alt="Story Recap Top 5 Leaderboard" /></td>
-    </tr>
-  </table>
-</details>
-
-*Screenshots use original fictional placeholder artwork and demo series labels.*
+*Showcase visuals use original placeholder artwork and demo series labels.*
 
 </div>
 
