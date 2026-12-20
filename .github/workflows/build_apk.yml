@@ -8,6 +8,7 @@ on:
       - beta
     paths-ignore:
       - '**.md'
+      - 'docs/**'
   pull_request:
   workflow_dispatch:
 

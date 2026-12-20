@@ -27,6 +27,40 @@
 
 ---
 
+## Screenshots
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center"><strong>Library Spotlight &amp; Frosted Dock</strong><br/><br/><img src="docs/screenshots/01_library_spotlight.jpg" width="250" alt="Library Spotlight and Frosted Dock" /></td>
+    <td align="center"><strong>Profile Hub &amp; 3D ID Card</strong><br/><br/><img src="docs/screenshots/02_more_profile_hub.jpg" width="250" alt="Profile Hub and 3D Reader ID Card" /></td>
+    <td align="center"><strong>Passport Barcode Scan</strong><br/><br/><img src="docs/screenshots/03_passport_verified.jpg" width="250" alt="Code128 Barcode Verification Scan" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Story Recap Receipt</strong><br/><br/><img src="docs/screenshots/05_recap_receipt.jpg" width="250" alt="Story Recap Vintage Thermal Receipt" /></td>
+    <td align="center"><strong>Manga 3x3 Studio</strong><br/><br/><img src="docs/screenshots/06_manga_3x3_studio.jpg" width="250" alt="Manga 3x3 Studio" /></td>
+    <td align="center"><strong>Panel Print Studio</strong><br/><br/><img src="docs/screenshots/07_panel_print_studio.jpg" width="250" alt="Panel Print Card Studio" /></td>
+  </tr>
+</table>
+
+<details>
+  <summary>More Story Recap Screenshots (24h Reading Tempo &amp; Top 5 Leaderboard)</summary>
+  <br/>
+  <table>
+    <tr>
+      <td align="center"><strong>24h Reading Tempo</strong><br/><br/><img src="docs/screenshots/04_recap_tempo.jpg" width="250" alt="24-Hour Reading Tempo" /></td>
+      <td align="center"><strong>Top 5 Leaderboard</strong><br/><br/><img src="docs/screenshots/08_top_leaderboard.jpg" width="250" alt="Story Recap Top 5 Leaderboard" /></td>
+    </tr>
+  </table>
+</details>
+
+*Screenshots use original fictional placeholder artwork and demo series labels.*
+
+</div>
+
+---
+
 ## What Makes Mochiku Unique 
 
 ### 1. Taste-Matched Library Spotlight (`LibrarySpotlightEngine`)
@@ -144,6 +178,16 @@ cd mochiku
 The compiled APKs will be located in `app/build/outputs/apk/`.
 
 *(Optional: If you want Google Drive Sync OAuth enabled in your own build, follow [CONTRIBUTING.md](CONTRIBUTING.md) to place your `client_secrets.json` in `app/src/main/assets/` or provide `GOOGLE_CLIENT_SECRETS_JSON` in GitHub Actions Secrets.)*
+
+---
+
+## Disclaimer
+
+Mochiku is a local reader and library viewer shell built on top of upstream Komikku/Mihon architecture.
+- Mochiku does **not** host, own, index, upload, cache on any server, or distribute manga, comics, or copyrighted media of any kind.
+- The app ships with **no pre-installed sources or extension repositories**. Reading relies either on the user's own local files (`Local Source`) or third-party extensions and trackers configured independently by the user.
+- Mochiku and its maintainers are **not affiliated** with any publishers, content providers, websites, or third-party extension authors. Users are solely responsible for complying with applicable copyright laws and terms of service for any external content or local files they access.
+- All series covers, panel illustrations, titles, and source labels shown in showcase screenshots are original fictional demo placeholders.
 
 ---
 
