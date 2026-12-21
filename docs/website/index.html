@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mochiku 餅ク — Manga reader for Android</title>
+<meta name="description" content="An open-source Android manga reader with a pure black OLED theme, personal reading recaps and offline creative studios.">
+<link rel="icon" href="media/mochiku.png"><link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<path id="petal" d="M25 24 Q10 11 21 2 L25 6 29 2 Q40 11 25 24"/>
+<symbol id="flower" viewBox="0 0 50 50"><g fill="currentColor"><use href="#petal"/><use href="#petal" transform="rotate(72 25 25)"/><use href="#petal" transform="rotate(144 25 25)"/><use href="#petal" transform="rotate(216 25 25)"/><use href="#petal" transform="rotate(288 25 25)"/></g></symbol>
+<symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M4 16v5h16v-5" stroke="currentColor" stroke-width="1.6" fill="none"/></symbol>
+</defs></svg>
+<div class="cover" id="top">
+<svg class="lines" viewBox="0 0 1400 900" preserveAspectRatio="none" aria-hidden="true"><g stroke="currentColor" fill="none"><circle cx="700" cy="450" r="685"/><path d="M0 220H1400M0 720H1400M700 0V900M0 220L1400 720M0 720L1400 220M280 0L925 900M280 900L925 0M35 220L700 900M35 720L700 0"/></g></svg>
+<svg class="petals" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
+<use href="#petal" transform="translate(355 123) rotate(60) scale(.65)"/>
+<use href="#petal" transform="translate(397 151) rotate(30) scale(.36)"/>
+<use href="#petal" transform="translate(45 364) rotate(115) scale(.42)"/>
+<use href="#petal" transform="translate(409 491) rotate(-130) scale(.72)"/>
+<use href="#petal" transform="translate(365 516) rotate(-108) scale(.39)"/>
+</svg>
+<header>
+<a class="brand" href="#top"><svg><use href="#flower"/></svg>Mochiku</a>
+<nav><a href="#features">Features</a><a href="#studios">Studios</a><a href="#about">About</a><a href="#download">Download</a></nav>
+<button class="menu" aria-label="Open menu" aria-haspopup="dialog"><i></i><i></i><i></i></button>
+</header>
+
+<main>
+<div class="jp" lang="ja">餅ク</div>
+<h1>Mochiku</h1>
+<p>An open-source manga reader for Android.<br>Made for OLED, built on Komikku.</p>
+<div class="actions"><a class="cta" href="#download"><svg><use href="#downloadIcon"/></svg>Download APK</a><a class="source" href="https://github.com/sky4302/mochiku">GitHub <span>↗</span></a></div>
+</main>
+<div class="reader"><img src="media/reader.webp" alt="Manga illustration of a reader looking at her phone beneath a golden sun" fetchpriority="high"><canvas class="hair" aria-hidden="true"></canvas><div class="wind" aria-hidden="true"></div></div>
+<button id="motion" aria-label="Pause animation" title="Pause animation">Ⅱ</button>
+<a class="scroll" href="#features"><b>↓</b> Scroll to explore</a>
+</div>
+<dialog aria-label="Navigation"><button class="close" aria-label="Close menu">×</button><nav></nav></dialog>
+<section id="features" aria-label="Features" aria-roledescription="carousel">
+<div class="stage" tabindex="0">
+<div class="rail"><h2>Features</h2><a href="#studios">Skip to studios ↓</a></div>
+<div class="slides"></div>
+<div class="controls">
+<button id="prev" aria-label="Previous feature">←</button>
+<div class="steps"></div>
+<button id="next" aria-label="Next feature">→</button>
+</div>
+</div>
+</section>
+<section id="studios">
+<h2>Creative studios</h2>
+<div class="pair">
+<article><div class="plate"><img loading="lazy" src="media/showcase/06_manga_3x3_studio.png" alt="Manga collage editor"></div><div><h3>Manga Grid Studio</h3><p>Pick nine covers from your library and save them as a high-resolution PNG collage.</p></div></article>
+<article><div class="plate"><img loading="lazy" src="media/showcase/07_panel_print_studio.png" alt="Panel Print editor"></div><div><h3>Panel Print Studio</h3><p>Crop a panel as you read, adjust the framing and export your print offline.</p></div></article>
+</div></section>
+<section id="about"><h2>About Mochiku</h2><div>
+<p>Mochiku is a community fork of <a href="https://github.com/komikku-app/komikku">Komikku</a>, built on the work of <a href="https://github.com/jobobby04/TachiyomiSY">TachiyomiSY</a> and <a href="https://github.com/mihonapp/mihon">Mihon</a>.</p>
+<details><summary>Reading and privacy</summary><p>Recommendations and recaps use the reading history stored on your device. No account is required. Mochiku provides the reader. You supply your own files or extensions.</p></details>
+<details><summary>Themes and compatibility</summary><p>Choose pure black for OLED screens, a light theme or Android’s dynamic colors. Mochiku supports Komikku and Mihon extensions on Android 8.0 and later.</p></details>
+<details><summary>Source and license</summary><p>Explore the <a href="https://github.com/sky4302/mochiku">source code</a> under the <a href="https://github.com/sky4302/mochiku/blob/main/LICENSE">Apache 2.0 license</a>. The OLED theme draws inspiration from <a href="https://github.com/realidkroo/Mochy-Music">Mochy Music</a>.</p></details>
+</div></section>
+<section id="download">
+<svg class="crest" aria-hidden="true"><use href="#flower"/></svg>
+<h2>Download</h2><p>Android 8.0+ &nbsp; · &nbsp; <a id="release" href="https://github.com/sky4302/mochiku/releases/latest">Release notes ↗</a></p>
+<label for="build">Choose an Android build</label>
+<select id="build"><option value="Universal">Universal APK (recommended)</option><option value="arm64-v8a">ARM64-v8a · Modern phones</option><option value="armeabi-v7a">ARMv7 · Older phones</option><option value="x86_64">x86_64 · Emulators and Chromebooks</option></select>
+<output for="build" id="filename">Mochiku-Universal.apk</output>
+<a class="cta" id="apk" href="https://github.com/sky4302/mochiku/releases/latest/download/Mochiku-Universal.apk"><svg><use href="#downloadIcon"/></svg>Download APK</a>
+</section>
+<footer><a class="brand" href="#top"><svg><use href="#flower"/></svg>Mochiku</a><a href="https://github.com/sky4302/mochiku/issues">Report an issue ↗</a><a href="#top">Back to top ↑</a></footer>
+<script src="hair.js"></script></body></html>
