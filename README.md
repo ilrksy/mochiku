@@ -15,6 +15,21 @@ A community fork of Komikku for Android with reading recaps, library recommendat
 
 </div>
 
+<!-- tour -->
+## Preview
+
+[![Mochiku](./tour.png)](./sample.mp4)
+
+[Watch the sample video](./sample.mp4) · [Open the full preview](./tour.png)
+
+### How to use this project
+
+1. Use the Android build guide or install the appropriate published build on a test device.
+2. Open the library and explore the reader settings.
+3. Compare display preferences with the library and recap screenshots below.
+
+<!-- /tour -->
+
 <details>
 <summary><strong>Table of contents</strong></summary>
 
