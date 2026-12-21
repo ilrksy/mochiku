@@ -1,3 +1,5 @@
+> This is a fork of the **Android app**. Website work belongs in [mochikusite](https://github.com/sky4302/mochikusite). [Upstream repository](https://github.com/sky4302/mochiku)
+
 <div align="center">
 
 <img src="mochiku.png" width="128" height="128" alt="Mochiku Logo" />
